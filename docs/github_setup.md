@@ -13,7 +13,7 @@
 
 ## 任务清单
 
-下表记录本次复现提交前的 GitHub Issue 状态，M3/M4 实测结果见 README。
+截至 2026-12-01，PR #15 已合并，#1–#11 均已关闭。M3/M4 里程碑完成本轮 LOL 范围的验收，论文其余数据集与原始训练见评估协议。
 
 | Issue | 标题 | 阶段 | 状态 |
 | --- | --- | --- | --- |
@@ -22,12 +22,12 @@
 | [#3](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/3) | [M1] 整合可重跑脚本、真实日志与权重获取说明 | M1 | closed |
 | [#4](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/4) | [M2] 确定统一的 5–10 张测试图与图片来源 | M2 | closed |
 | [#5](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/5) | [M2] 生成统一视觉对比图及定性观察记录 | M2 | closed |
-| [#6](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/6) | [M3] 统一测试集与 PSNR/SSIM 评估协议 | M3 | open |
-| [#7](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/7) | [M3] 测量并分析两个模型的增强质量与推理效率 | M3 | open |
-| [#8](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/8) | [M3] 撰写两篇论文的方法对比与讨论 | M3 | open |
-| [#9](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/9) | [M4] 建立 LLFormer 原始分块推理基线 | M4 | open |
-| [#10](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/10) | [M4] 实现加权重叠融合并进行正确性检查 | M4 | open |
-| [#11](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/11) | [M4] 完成分块大小/重叠率/融合策略消融实验 | M4 | open |
+| [#6](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/6) | [M3] 统一测试集与 PSNR/SSIM 评估协议 | M3 | closed |
+| [#7](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/7) | [M3] 测量并分析两个模型的增强质量与推理效率 | M3 | closed |
+| [#8](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/8) | [M3] 撰写两篇论文的方法对比与讨论 | M3 | closed |
+| [#9](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/9) | [M4] 建立 LLFormer 原始分块推理基线 | M4 | closed |
+| [#10](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/10) | [M4] 实现加权重叠融合并进行正确性检查 | M4 | closed |
+| [#11](https://github.com/xiaosen-017/LowLight-Transformer-Lab/issues/11) | [M4] 完成分块大小/重叠率/融合策略消融实验 | M4 | closed |
 
 现有11个研究/开发Issues、4个里程碑。阶段/类型标签为m1、m2、m3、m4、documentation、experiment、enhancement、bug。
 
