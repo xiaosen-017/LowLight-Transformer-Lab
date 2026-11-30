@@ -1,0 +1,12 @@
+{
+  "experiments/m3_evaluation/llformer/metrics.csv": "bb956669c170347e72cf4b9a64fd563c97dd2756638db6cb0d6e01c8e565fa3c",
+  "results/m3/lolv1_eval15_windows/llformer/benchmark.json": "81d23bebfc4a3f7184dd44f22aa99982e4de803ed596734e4c1bff25d4c4b870",
+  "results/m3/lolv1_eval15_windows/llformer/metrics.csv": "22ab974c5f123620d40ff77dbb5a9f9b0ae27925763fdf620c657f7068b54f29",
+  "results/m3/lolv1_eval15_windows/retinexformer/benchmark.json": "f1c99e6fe0f47f5eeefd88737e384a570d4586fd5e118c1e49f234760e3e5b82",
+  "results/m3/lolv1_eval15_windows/retinexformer/metrics.csv": "8b6a4396778294630afda31e148e051be8e946103d149adf80295897633f8877",
+  "results/m4/lol_eval15_v1/edges/edge_metrics.csv": "8e1a3c4d5594ae3ed25fb5ce23ba93f84c2435110fee3bd46e15ffb8bd97576a",
+  "results/m4/lol_eval15_v1/eval-A/metrics.csv": "a08d24bca2e7ecae7d5f2bd226d265f5d43e53d6fa7a12da991ce5d232572a4c",
+  "results/m4/lol_eval15_v1/eval-B/metrics.csv": "cd4efacb35138ad87742ca5b1b759b0abbae3783ab2fedb3386e2f8d41c2bc59",
+  "results/m4/lol_eval15_v1/eval-C/metrics.csv": "da4830f81cf632eb579e8bddff6dc7efdc2be9827f56098cd62530f627e6524d",
+  "results/m4/lol_eval15_v1/eval-D/metrics.csv": "068331f680f5938bfa842139c8a4b8339d092bfff204e023ef66d2abfc0c3a75"
+}
