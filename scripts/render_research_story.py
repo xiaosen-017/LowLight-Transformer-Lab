@@ -149,7 +149,7 @@ def main():
     fig.text(0.12, 0.94, "LOL-v1, all 15 pairs | Linked points use the same grid | Archived Apple CPU experiment", fontsize=10)
     save(fig, "fusion_tradeoff")
 
-    manifest = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+    manifest = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
                 for p in sorted(set(sources))}
     (OUTPUT / "source_manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")
     print("Rendered three figures from archived data. All 15 pairs and all five timing repeats retained.")
